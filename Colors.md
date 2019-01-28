@@ -9,7 +9,7 @@ The HighPoint-Orlando Theme uses the standard color designations from Bootstrap 
 | secondary | #d6d1ce | [[/images/secondary.png]] |
 | success | #28a745 | [[/images/success.png]] |
 | danger | #dc3545 | [[/images/danger.png]] |
-| warning | #ffc107 | [/images/warning.png] |
+| warning | #ffc107 | [[/images/warning.png]] |
 | info | #17a2b8 | [[/images/info.png]] |
 | light| #f8f9fa | [[/images/light.png]] |
 | dark | #343a40 | [[/images/dark.png]] |
@@ -49,7 +49,7 @@ The following background classes are available:
 | `bg-secondary` | #d6d1ce | [[/images/secondary.png]] |
 | `bg-success` | #28a745 | [[/images/success.png]] |
 | `bg-danger` | #dc3545 | [[/images/danger.png]] |
-| `bg-warning` | #ffc107 | [/images/warning.png] |
+| `bg-warning` | #ffc107 | [[/images/warning.png]] |
 | `bg-info` | #17a2b8 | [[/images/info.png]] |
 | `bg-light`| #f8f9fa | [[/images/light.png]] |
 | `bg-dark` | #343a40 | [[/images/dark.png]] |
