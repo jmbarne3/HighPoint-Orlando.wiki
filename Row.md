@@ -4,7 +4,7 @@ The `[row]` shortcode allows for the addition of Bootstrap 4 rows for content la
 
 `[row <attributes>]CONTENT[/row]`
 
-All content that should be within the container needs to be in between the opening tag `[row]` and the closing tag `[/row]`. **Both tags must be present.** If the closing tag is missing, the rest of the page's layout, including the footer, can be effected.
+All content that should be within the row needs to be in between the opening tag `[row]` and the closing tag `[/row]`. **Both tags must be present.** If the closing tag is missing, the rest of the page's layout, including the footer, can be effected.
 
 ### Attributes
 
