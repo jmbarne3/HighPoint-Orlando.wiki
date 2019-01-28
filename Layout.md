@@ -75,6 +75,23 @@ Columns provide the ability to arrange content horizontally within the grid syst
 
 [[/images/columns-ex.png]]
 
-In the above example, the first row would be divided into two equal columns and the second tow into three equal columns. *Note: In the above example the content would only be laid out this way on large tablets and desktops. Smaller screens, such as cell phones would see each column stacked on top of each other in the order they appear in the markup. More on responsive layouts below.*
+In the above example, the first row would be divided into two equal columns and the second tow into three equal columns. In the above example the content would only be laid out this way on large tablets and desktops. Smaller screens, such as cell phones would see each column stacked on top of each other in the order they appear in the markup. More on responsive layouts below.
+
+In addition to the responsive layout utilities described in the next section, the `[col]` shortcode has additional attributes for adding classes and html styles.
 
 [Read More about the Col Shortcode](./Column)
+
+#### Responsive Column Utilities
+
+The Bootstrap Grid system additionally allows for different column sizes at various screen sizes. As a general rule, columns for desktop screen sizes can be defined using the `md` attribute, allowing for horizontal layouts at the larger screen sizes and stacked content at smaller screen sizes. However, more granular control of the layout can be accomplished by defining the column sizes specifically for other screen sizes.
+
+The list of responsive breakpoints can be found on the [Bootstrap 4 documentation](https://getbootstrap.com/docs/4.0/layout/overview/#responsive-breakpoints), but for reference, the table below provides a good cheat sheet:
+
+| Breakpoint | Device | Width |
+|------------|--------|-------|
+| xs | Mobile | 0px - 575px |
+| sm | Landscape Phones | 576px - 767px |
+| md | Tablets | 768px - 991px |
+| lg | Desktops | 992px - 1199px |
+| xl | Large Desktops | 1200px+ |
+|----|----|----|
