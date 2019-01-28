@@ -6,3 +6,4 @@
         * [Column](./Column)
     * [Components](./Components)
         * [Button](./Button)
+        * [Ministries](./Ministries)
