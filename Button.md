@@ -69,3 +69,24 @@ or
 ```
 
 [[/images/buttons-sizes.png|All button sizes]]
+
+**Block Buttons**
+
+Block buttons will stretch the width of the container they're within.
+
+```
+[row]
+    [col md="3" class="bg-light"]
+        [button href="#" block="false"]Button Text[/button]
+        <hr>
+        [button href="#" block="true"]Button Text[/button]
+    [/col]
+    [col md="9" class="bg-secondary"]
+        [button href="#" block="false"]Button Text[/button]
+        <hr>
+        [button href="#" block="true"]Button Text[/button]
+    [/col]
+[/row]
+```
+
+[[/images/buttons-block.png|Buttons using the block true attribute]]
