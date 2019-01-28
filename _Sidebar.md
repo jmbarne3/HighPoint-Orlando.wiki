@@ -7,3 +7,5 @@
     * [Components](./Components)
         * [Button](./Button)
         * [Ministries](./Ministries)
+        * [People](./People)
+        * [People List](./People#usage-people-list)
