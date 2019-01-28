@@ -3,7 +3,7 @@ There are a number of plugins the HighPoint-Orlando theme supports. In general, 
 ## Components
 * [Buttons](./Button)
 * [Ministry Shortcode](./Ministries)
-* [Ministry List Shortcode](./Ministries#List)
+* [Ministry List Shortcode](./Ministries#list)
 * [Person Shortcode](./People)
-* [Person List Shortcode](./People#List)
+* [Person List Shortcode](./People#list)
 * [Events List](./Events)
