@@ -120,20 +120,20 @@ You could achieve this layout using the following markup:
 [/row]
 ```
 
-[[/images/responsive-layout-xl.png|Responsive layout at xl breakpoit]]
-*Cards at the xl (large desktop) screen size*
+**Cards at the xl (large desktop) screen size**
+[[/images/responsive-layout-xl.png|Responsive layout at xl breakpoint]]
 
+**Cards at the lg (desktop) screen size**
 [[/images/responsive-layout-lg.png|Responsive layout at lg breakpoit]]
-*Cards at the lg (desktop) screen size*
 
+**Cards at the md (tablet) screen size**
 [[/images/responsive-layout-md.png|Responsive layout at md breakpoit]]
-*Cards at the md (tablet) screen size*
 
+**Cards at the sm (portrait phone) screen size**
 [[/images/responsive-layout-sm.png|Responsive layout at sm breakpoit]]
-*Cards at the sm (portrait phone) screen size*
 
+**Cards at the xs (phone) screen size**
 [[/images/responsive-layout-xs.png|Responsive layout at xs breakpoit]]
-*Cards at the xs (phone) screen size*
 
 It should be noted that the `xs` screen size isn't provided in the above shortcodes. This is because the default column size is 12 when not provided, so it's not necessary to provide this value unless you're overriding a lower screen size value specifically.
 
@@ -187,14 +187,14 @@ It is also possible to allow content to be laid out evenly without providing spe
 [/row]
 ```
 
+**Columns of equal width are created from the md (desktop) screen size and up.**
 [[images/layout-auto-lg.png|Automatic Columns Layout at lg screen size]]
-*Columns of equal width are created from the md (desktop) screen size and up.*
 
+**Columns will wrap to the next row to prevent content from being clipped.**
 [[images/layout-auto-md.png|Automatic Columns Layout at md screen size]]
-*Columns will wrap to the next row to prevent content from being clipped.*
 
+**At screen sizes below md, the content will stack as usual.**
 [[images/layout-auto-xs.png|Automatic Columns Layout at xs and sm screen sizes]]
-*At screen sizes below md, the content will stack as usual.*
 
 Content sizes can also be mixed in to allow for equal column sizes with the remaining available space after defining a column.
 
@@ -206,11 +206,11 @@ Content sizes can also be mixed in to allow for equal column sizes with the rema
 [/row]
 ```
 
+**Two columns of equal width with a third column with half width at lg screen size.**
 [[images/layout-auto-mixed-lg.png|Automatic Columns layout with fixed size on one column at lg screen size]]
-*Two columns of equal width with a third column with half width at lg screen size.*
 
+**Columns will wrap to the next row to prevent content from being clipped.**
 [[images/layout-auto-mixed-md.png|Automatic Columns layout with fixed size on one column at md screen size]]
-*Columns will wrap to the next row to prevent content from being clipped.*
 
+**At screen sizes below md, the content will stack as usual.**
 [[images/layout-auto-mixed-xs.png|Automatic Columns layout with fixed size on one column at xs and sm screen sizes]]
-*At screen sizes below md, the content will stack as usual.*
