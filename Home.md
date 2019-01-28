@@ -1,3 +1,1 @@
-Welcome to the HighPoint-Orlando wiki!
-
-
+Welcom to the HighPoint-Orlando wiki!
