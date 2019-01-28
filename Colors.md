@@ -58,9 +58,22 @@ One additional background is also available and is used on the site's homepage a
 
 `bg-bloom`: Creates a gradient bloom of the primary color to black:
 
-<div style="linear-gradient(175deg, $black 0%,#231504 60%,#8e5c11 75%,$primary 100%); min-height: 200px; width: 100%;">
-    Content
-</div>
+[[/images/bg-bloom.png]]
 
 ### Text Color
 
+The same colors apply to text as well (lighter texts have been given dark backgrounds for readability):
+
+```
+<p class="text-primary">This is some text</p>
+<p class="text-complimentary">This is some text</p>
+<p class="text-secondary bg-dark">This is some text</p>
+<p class="text-success">This is some text</p>
+<p class="text-danger">This is some text</p>
+<p class="text-warning">This is some text</p>
+<p class="text-info">This is some text</p>
+<p class="text-light bg-dark">This is some text</p>
+<p class="text-dark">This is some text</p>
+```
+
+[[/images/text-color.png]]
