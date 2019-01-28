@@ -24,7 +24,7 @@ The button text needs to be in between the opening tag `[button]` and the closin
 
 *All examples are shown on a dark background for contrast purposes with the darker colors*
 
-** Standard buttons of all colors **
+**Standard buttons of all colors**
 
 ```
 [button class="mb-2" href="#"]Primary Button[/button]
@@ -41,7 +41,7 @@ The button text needs to be in between the opening tag `[button]` and the closin
 
 [[/images/buttons-standard.png|All outline button colors]]
 
-** Outline buttons of all colors **
+**Outline buttons of all colors**
 
 ```
 [button href="#" outline="true"]Primary Button[/button]
@@ -58,7 +58,7 @@ The button text needs to be in between the opening tag `[button]` and the closin
 
 [[/images/buttons-outline.png|All button colors]]
 
-** Button Sizes **
+**Button Sizes**
 
 ```
 [button href="#" size="sm"]Small Button[/button]
