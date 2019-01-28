@@ -44,15 +44,15 @@ The following background classes are available:
 
 | Class | Example |
 | ---- | ---- |
-| `bg-primary` | #ee801e | [[/images/primary.png]] |
-| `bg-complimentary` | #148691 | [[/images/complimentary.png]] |
-| `bg-secondary` | #d6d1ce | [[/images/secondary.png]] |
-| `bg-success` | #28a745 | [[/images/success.png]] |
-| `bg-danger` | #dc3545 | [[/images/danger.png]] |
-| `bg-warning` | #ffc107 | [[/images/warning.png]] |
-| `bg-info` | #17a2b8 | [[/images/info.png]] |
-| `bg-light`| #f8f9fa | [[/images/light.png]] |
-| `bg-dark` | #343a40 | [[/images/dark.png]] |
+| `bg-primary` | [[/images/primary.png]] |
+| `bg-complimentary` | [[/images/complimentary.png]] |
+| `bg-secondary` | [[/images/secondary.png]] |
+| `bg-success` | [[/images/success.png]] |
+| `bg-danger` | [[/images/danger.png]] |
+| `bg-warning` | [[/images/warning.png]] |
+| `bg-info` | [[/images/info.png]] |
+| `bg-light`| [[/images/light.png]] |
+| `bg-dark` | [[/images/dark.png]] |
 
 One additional background is also available and is used on the site's homepage at the time of the writing of this documentarion.
 
