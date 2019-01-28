@@ -94,4 +94,123 @@ The list of responsive breakpoints can be found on the [Bootstrap 4 documentatio
 | md | Tablets | 768px - 991px |
 | lg | Desktops | 992px - 1199px |
 | xl | Large Desktops | 1200px+ |
-|----|----|----|
+
+These breakpoints can be used to provide unique layouts for each screen size. For example, if a list of cards are being placed on the page, and the desired layouts are as follows:
+
+* Large Desktops: 6 Cards per row
+* Desktops: 4 Cards per row
+* Tablets: 3 Cards per row
+* Landscape Phones: 2 Cards per row
+* Portait phones: 1 card per row
+
+You could achieve this layout using the following markup:
+
+```
+[row]
+    [col sm="6" md="4" lg="3" xl="2"]
+        <!-- Card markup here -->
+    [/col]
+    [col sm="6" md="4" lg="3" xl="2"]
+        <!-- Card markup here -->
+    [/col]
+    [col sm="6" md="4" lg="3" xl="2"]
+        <!-- Card markup here -->
+    [/col]
+    ...
+[/row]
+```
+
+[[/images/responsive-layout-xl.png|Responsive layout at xl breakpoit]]
+*Cards at the xl (large desktop) screen size*
+
+[[/images/responsive-layout-lg.png|Responsive layout at lg breakpoit]]
+*Cards at the lg (desktop) screen size*
+
+[[/images/responsive-layout-md.png|Responsive layout at md breakpoit]]
+*Cards at the md (tablet) screen size*
+
+[[/images/responsive-layout-sm.png|Responsive layout at sm breakpoit]]
+*Cards at the sm (portrait phone) screen size*
+
+[[/images/responsive-layout-xs.png|Responsive layout at xs breakpoit]]
+*Cards at the xs (phone) screen size*
+
+It should be noted that the `xs` screen size isn't provided in the above shortcodes. This is because the default column size is 12 when not provided, so it's not necessary to provide this value unless you're overriding a lower screen size value specifically.
+
+#### Mobile First Approach
+
+Bootstrap 4 takes a mobile first approach to layout. Keeping in mind that the default column size is 12 at the `xs` breakpoint, the column size by default is 12 for *all* breakpoints until it is override at a higher breakpoint. Below are some examples of what to expect when setting column sizes:
+
+##### Example 1
+
+```
+[col md="6"]CONTENT[/col]
+```
+
+| Breakpoint | Column Size |
+| --- | --- |
+| xs | 12 |
+| sm | 12 |
+| md | 6 |
+| lg | 6 |
+| xl | 6 |
+
+The default column size of 12 at `xs` is applied up until the overriden breakpoint, in this case the tablet `md` breakpoint. From that point on the column of 6 is used.
+
+##### Example 2
+
+```
+[col sm="4" lg="2" xl="1"]CONTENT[/col]
+```
+
+| Breakpoint | Column Size |
+| --- | --- |
+| xs | 12 |
+| sm | 4 |
+| md | 4 |
+| lg | 2 |
+| xl | 1 |
+
+In this example, the default column of 12 at `xs` is applied until it is overriden at the `sm` breakpoint. The `sm` column size of 4 is applied to the `md` breakpoint because no specific `md` column size is provided. The column size then changes to 2 at the `lg` breakpoint, and then again to 1 at the `xl` breakpoint.
+
+#### Automatic Columns
+
+It is also possible to allow content to be laid out evenly without providing specific column sizes. This can be useful when wanting to layout content that doesn't evenly divide into 12. This is accomplished by passing in the value `none` into the appropriate breakpoint attribute:
+
+```
+[row]
+    [col md="none"]Content 1[/col]
+    [col md="none"]Content 2[/col]
+    [col md="none"]Content 3[/col]
+    [col md="none"]Content 4[/col]
+    [col md="none"]Content 5[/col]
+[/row]
+```
+
+[[images/layout-auto-lg.png|Automatic Columns Layout at lg screen size]]
+*Columns of equal width are created from the md (desktop) screen size and up.*
+
+[[images/layout-auto-md.png|Automatic Columns Layout at md screen size]]
+*Columns will wrap to the next row to prevent content from being clipped.*
+
+[[images/layout-auto-xs.png|Automatic Columns Layout at xs and sm screen sizes]]
+*At screen sizes below md, the content will stack as usual.*
+
+Content sizes can also be mixed in to allow for equal column sizes with the remaining available space after defining a column.
+
+```
+[row]
+    [col md="none"]<div class="bg-primary p-5">Content 1</div>[/col]
+    [col md="none"]<div class="bg-secondary p-5">Content 2</div>[/col]
+    [col md="6"]<div class="bg-success p-5">Content 3</div>[/col]
+[/row]
+```
+
+[[images/layout-auto-mixed-lg.png|Automatic Columns layout with fixed size on one column at lg screen size]]
+*Two columns of equal width with a third column with half width at lg screen size.*
+
+[[images/layout-auto-mixed-md.png|Automatic Columns layout with fixed size on one column at md screen size]]
+*Columns will wrap to the next row to prevent content from being clipped.*
+
+[[images/layout-auto-mixed-xs.png|Automatic Columns layout with fixed size on one column at xs and sm screen sizes]]
+*At screen sizes below md, the content will stack as usual.*
