@@ -55,6 +55,8 @@ List a person with the slug "john-smith" with a name element of a span:
 
 The people-list shortcode does not support inner content.
 
+### Attributes
+
 | Attribute | Allowed Values | Default Value | Description |
 | --- | --- | --- | --- |
 | layout | Valid people-list layouts | default | The layout used to display the people list. Currently, only 'default' is supported. |
