@@ -1,1 +1,3 @@
-Welcom to the HighPoint-Orlando wiki!
+Welcome to the HighPoint-Orlando Theme wiki!
+
+This documentation is organized
