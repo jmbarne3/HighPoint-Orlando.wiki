@@ -41,6 +41,8 @@ In the above example, in order to force the second row of content to appear belo
 [/row]
 ```
 
+[[/images/rows-ex.png]]
+
 The above code will create two rows, with 3 columns, each taking up half the width of the container.
 
 [Read More about the Row Shortcode](./Row)
@@ -71,6 +73,8 @@ Columns provide the ability to arrange content horizontally within the grid syst
 [/row]
 ```
 
+[[/images/columns-ex.png]]
+
 In the above example, the first row would be divided into two equal columns and the second tow into three equal columns. *Note: In the above example the content would only be laid out this way on large tablets and desktops. Smaller screens, such as cell phones would see each column stacked on top of each other in the order they appear in the markup. More on responsive layouts below.*
 
-[Read More about the Col Shortcode](./Columns)
+[Read More about the Col Shortcode](./Column)
