@@ -8,7 +8,7 @@ When you first create the page and add a title, a permalink will appear directly
 
 ## Adding Content
 
-All content, excluding the header and footer of a page, is defined in the content wysiwyg (what you see is what you get). From within the wysiwyg, you can add headings, text, images, lists, blockquotes and format text in various ways. WordPress has [fairly extensive documentation](https://make.wordpress.org/support/user-manual/content/editors/visual-editor/#outdent-indent) on the wysiwyg, so standard WordPress functionality won't be convered here.
+All content, excluding the header and footer of a page, is defined in the content wysiwyg (what you see is what you get). From within the wysiwyg, you can add headings, text, images, lists, blockquotes and format text in various ways. WordPress has [fairly extensive documentation](https://make.wordpress.org/support/user-manual/content/editors/visual-editor/) on the wysiwyg, so standard WordPress functionality won't be convered here.
 
 However, there are a number of shortcodes available for use with this theme - provided by various plugins - and the content wysiwyg is where you add these.
 
