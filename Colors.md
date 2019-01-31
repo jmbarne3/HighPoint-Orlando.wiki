@@ -4,15 +4,15 @@ The HighPoint-Orlando Theme uses the standard color designations from Bootstrap 
 
 | Name | Hex Code | Color |
 | ---- | ---- | ---- |
-| primary | #ee801e | [[/images/primary.png]] |
-| complimentary | #148691 | [[/images/complimentary.png]] |
-| secondary | #d6d1ce | [[/images/secondary.png]] |
-| success | #28a745 | [[/images/success.png]] |
-| danger | #dc3545 | [[/images/danger.png]] |
-| warning | #ffc107 | [[/images/warning.png]] |
-| info | #17a2b8 | [[/images/info.png]] |
-| light| #f8f9fa | [[/images/light.png]] |
-| dark | #343a40 | [[/images/dark.png]] |
+| primary | #ee801e | [[/images/primary.jpeg]] |
+| complimentary | #148691 | [[/images/complimentary.jpeg]] |
+| secondary | #d6d1ce | [[/images/secondary.jpeg]] |
+| success | #28a745 | [[/images/success.jpeg]] |
+| danger | #dc3545 | [[/images/danger.jpeg]] |
+| warning | #ffc107 | [[/images/warning.jpeg]] |
+| info | #17a2b8 | [[/images/info.jpeg]] |
+| light| #f8f9fa | [[/images/light.jpeg]] |
+| dark | #343a40 | [[/images/dark.jpeg]] |
 
 ## Color Utilities
 
@@ -26,11 +26,11 @@ For example, to add a primary background to a div you can use the following HTML
 </div>
 ```
 
-[[/images/primary-background.png|Primary background with black text]]
+[[/images/primary-background.jpeg|Primary background with black text]]
 
 Text color does not change automatically when a background color is set, so this would also need to added for most darker backgrounds:
 
-[[/images/primary-background-white-text.png|Primary background with white text]]
+[[/images/primary-background-white-text.jpeg|Primary background with white text]]
 
 ```
 <div class="bg-primary text-white">
@@ -44,21 +44,21 @@ The following background classes are available:
 
 | Class | Example |
 | ---- | ---- |
-| `bg-primary` | [[/images/primary.png]] |
-| `bg-complimentary` | [[/images/complimentary.png]] |
-| `bg-secondary` | [[/images/secondary.png]] |
-| `bg-success` | [[/images/success.png]] |
-| `bg-danger` | [[/images/danger.png]] |
-| `bg-warning` | [[/images/warning.png]] |
-| `bg-info` | [[/images/info.png]] |
-| `bg-light`| [[/images/light.png]] |
-| `bg-dark` | [[/images/dark.png]] |
+| `bg-primary` | [[/images/primary.jpeg]] |
+| `bg-complimentary` | [[/images/complimentary.jpeg]] |
+| `bg-secondary` | [[/images/secondary.jpeg]] |
+| `bg-success` | [[/images/success.jpeg]] |
+| `bg-danger` | [[/images/danger.jpeg]] |
+| `bg-warning` | [[/images/warning.jpeg]] |
+| `bg-info` | [[/images/info.jpeg]] |
+| `bg-light`| [[/images/light.jpeg]] |
+| `bg-dark` | [[/images/dark.jpeg]] |
 
 One additional background is also available and is used on the site's homepage at the time of the writing of this documentarion.
 
 `bg-bloom`: Creates a gradient bloom of the primary color to black:
 
-[[/images/bg-bloom.png]]
+[[/images/bg-bloom.jpeg]]
 
 ### Text Color
 
@@ -76,4 +76,4 @@ The same colors apply to text as well (lighter texts have been given dark backgr
 <p class="text-dark">This is some text</p>
 ```
 
-[[/images/text-color.png]]
+[[/images/text-color.jpeg]]

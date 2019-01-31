@@ -10,7 +10,7 @@ Shortcodes are WordPress specific codes that are used to add content onto pages.
 
 This shortcode would create a button on the page with some default stylings on the page:
 
-[[/images/button-shortcode-ex.png|Button Shortcode Example]]
+[[/images/button-shortcode-ex.jpeg|Button Shortcode Example]]
 
 The text directly after the opening bracket is the shortcode: `[button`. The next portion is the `href` attribute, which sets the URL of the link: `href="https://github.com/jmbarne3/..."`. The text within the opening and closing tags - `[button href...]HighPoint Wiki[/button]` is the *inner content*, and is available on many shortcodes to specify the content of the component being added, in this case the button text. Whenever using inner content, a closing shortcode is required: `[/button]`.
 

@@ -41,7 +41,7 @@ In the above example, in order to force the second row of content to appear belo
 [/row]
 ```
 
-[[/images/rows-ex.png]]
+[[/images/rows-ex.jpeg]]
 
 The above code will create two rows, with 3 columns, each taking up half the width of the container.
 
@@ -73,7 +73,7 @@ Columns provide the ability to arrange content horizontally within the grid syst
 [/row]
 ```
 
-[[/images/columns-ex.png]]
+[[/images/columns-ex.jpeg]]
 
 In the above example, the first row would be divided into two equal columns and the second tow into three equal columns. In the above example the content would only be laid out this way on large tablets and desktops. Smaller screens, such as cell phones would see each column stacked on top of each other in the order they appear in the markup. More on responsive layouts below.
 
@@ -121,19 +121,19 @@ You could achieve this layout using the following markup:
 ```
 
 **Cards at the xl (large desktop) screen size**
-[[/images/responsive-layout-xl.png|Responsive layout at xl breakpoint]]
+[[/images/responsive-layout-xl.jpeg|Responsive layout at xl breakpoint]]
 
 **Cards at the lg (desktop) screen size**
-[[/images/responsive-layout-lg.png|Responsive layout at lg breakpoit]]
+[[/images/responsive-layout-lg.jpeg|Responsive layout at lg breakpoit]]
 
 **Cards at the md (tablet) screen size**
-[[/images/responsive-layout-md.png|Responsive layout at md breakpoit]]
+[[/images/responsive-layout-md.jpeg|Responsive layout at md breakpoit]]
 
 **Cards at the sm (portrait phone) screen size**
-[[/images/responsive-layout-sm.png|Responsive layout at sm breakpoit]]
+[[/images/responsive-layout-sm.jpeg|Responsive layout at sm breakpoit]]
 
 **Cards at the xs (phone) screen size**
-[[/images/responsive-layout-xs.png|Responsive layout at xs breakpoit]]
+[[/images/responsive-layout-xs.jpeg|Responsive layout at xs breakpoit]]
 
 It should be noted that the `xs` screen size isn't provided in the above shortcodes. This is because the default column size is 12 when not provided, so it's not necessary to provide this value unless you're overriding a lower screen size value specifically.
 
@@ -188,13 +188,13 @@ It is also possible to allow content to be laid out evenly without providing spe
 ```
 
 **Columns of equal width are created from the md (desktop) screen size and up.**
-[[images/layout-auto-lg.png|Automatic Columns Layout at lg screen size]]
+[[images/layout-auto-lg.jpeg|Automatic Columns Layout at lg screen size]]
 
 **Columns will wrap to the next row to prevent content from being clipped.**
-[[images/layout-auto-md.png|Automatic Columns Layout at md screen size]]
+[[images/layout-auto-md.jpeg|Automatic Columns Layout at md screen size]]
 
 **At screen sizes below md, the content will stack as usual.**
-[[images/layout-auto-xs.png|Automatic Columns Layout at xs and sm screen sizes]]
+[[images/layout-auto-xs.jpeg|Automatic Columns Layout at xs and sm screen sizes]]
 
 Content sizes can also be mixed in to allow for equal column sizes with the remaining available space after defining a column.
 
@@ -207,10 +207,10 @@ Content sizes can also be mixed in to allow for equal column sizes with the rema
 ```
 
 **Two columns of equal width with a third column with half width at lg screen size.**
-[[images/layout-auto-mixed-lg.png|Automatic Columns layout with fixed size on one column at lg screen size]]
+[[images/layout-auto-mixed-lg.jpeg|Automatic Columns layout with fixed size on one column at lg screen size]]
 
 **Columns will wrap to the next row to prevent content from being clipped.**
-[[images/layout-auto-mixed-md.png|Automatic Columns layout with fixed size on one column at md screen size]]
+[[images/layout-auto-mixed-md.jpeg|Automatic Columns layout with fixed size on one column at md screen size]]
 
 **At screen sizes below md, the content will stack as usual.**
-[[images/layout-auto-mixed-xs.png|Automatic Columns layout with fixed size on one column at xs and sm screen sizes]]
+[[images/layout-auto-mixed-xs.jpeg|Automatic Columns layout with fixed size on one column at xs and sm screen sizes]]

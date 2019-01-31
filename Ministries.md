@@ -15,5 +15,5 @@ The `[ministries]` shortcode does not support any inner content.
 
 `[ministries]`
 
-[[/images/ministries-shortcode.png|Screenshot of the ministries shortcode output.]]
+[[/images/ministries-shortcode.jpeg|Screenshot of the ministries shortcode output.]]
 

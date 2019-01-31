@@ -39,7 +39,7 @@ The button text needs to be in between the opening tag `[button]` and the closin
 [button class="mb-2" href="#" color="dark"]Dark Button[/button]
 ```
 
-[[/images/buttons-standard.png|All outline button colors]]
+[[/images/buttons-standard.jpeg|All outline button colors]]
 
 **Outline buttons of all colors**
 
@@ -56,7 +56,7 @@ The button text needs to be in between the opening tag `[button]` and the closin
 [button href="#" color="dark" outline="true"]Dark Button[/button]
 ```
 
-[[/images/buttons-outline.png|All button colors]]
+[[/images/buttons-outline.jpeg|All button colors]]
 
 **Button Sizes**
 
@@ -68,7 +68,7 @@ or
 [button href="#" size="lg"]Large Button[/button]
 ```
 
-[[/images/buttons-sizes.png|All button sizes]]
+[[/images/buttons-sizes.jpeg|All button sizes]]
 
 **Block Buttons**
 
@@ -89,4 +89,4 @@ Block buttons will stretch the width of the container they're within.
 [/row]
 ```
 
-[[/images/buttons-block.png|Buttons using the block true attribute]]
+[[/images/buttons-block.jpeg|Buttons using the block true attribute]]

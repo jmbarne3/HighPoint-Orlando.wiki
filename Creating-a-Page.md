@@ -17,7 +17,7 @@ For a full explanation of shortcodes and a list the shortcodes provided by this 
 In brief, a shortcode is special tag that allows content to be easily added to a page without having to mark up custom HTML. For example, WordPress provides a `[caption]` shortcode that, when wrapped around an image, will add a caption underneath the iamge:
 
 ```
-[caption]<img src="/images/highpoint-church.jpg"> The Main Santurary of HighPoint Church[/caption]
+[caption]<img src="/images/highpoint-church.jpeg"> The Main Santurary of HighPoint Church[/caption]
 ```
 
 In the above example, an image called "highpoint-church.jpg" would be displayed with the caption "The Main Sancturary of HighPoint Church" directly underneath the image.
