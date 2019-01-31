@@ -1,0 +1,1 @@
+WordPress Pages - as opposed to Posts - are intended for arbitrary content that doesn't fit into any other defined content type. In the case of this theme and its associated plugins, anything that's not a ministry, person or event will probably end up on a page.
